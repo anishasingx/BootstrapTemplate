@@ -1,0 +1,105 @@
+*
+{
+    font-family: "Inter", sans-serif;
+}
+.btn-outline-success
+{
+    background: white;
+}
+
+.btn-animate
+{
+    transition: 0.3s;
+}
+.btn-animate:hover
+{
+    transform: scale(1.1);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2) ;
+}
+
+.animate
+{
+    transition: 0.3s;
+}
+.animate:hover
+{
+    transform: scale(1.1);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2) ;
+}
+
+.btn-outline-primary
+{
+    background: white;
+}
+.text-blue
+{
+    color: #2699fb;
+}
+.myborder
+{
+    background-image: url("../images/line.png");
+    background-size: cover;
+}
+.btn-sm-100
+{
+    width: 100%;
+}
+.my-fs h2
+{
+    font-size: 1.3rem;
+    color: #2699fb;
+}
+.my-fs p
+{
+    font-size: 0.7rem;
+}
+.highlights-section
+{
+    background-color: #f7faff;
+}
+i
+{
+    color: #2699fb;
+}
+
+.my-fs-xs
+{
+    font-size: 0.1rem;
+}
+.my-fs-sm h4
+{
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+.my-fs-sm p
+{
+    font-size: 0.6rem;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon
+{
+    background-color: black;
+    border-radius: 50%;
+    opacity: red;
+}
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active
+{
+    border-bottom: 2px solid #2699fb;
+}
+   
+.big-icon
+{
+    font-size: 2rem;
+}
+.big-icon
+{
+    font-size: 2.5rem;
+}
+.h-white:hover
+{
+    color: #2699fb;
+}
+
+.fs-sm
+{
+    font-size: 0.7rem;
+}
